@@ -1,12 +1,12 @@
 <!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kirkenta Inc. · Menú</title><style>
-:root{--fondo:#fff7ed;--tarjeta:#fff;--texto:#1c1917;--suave:#78716c;--borde:#e7e5e4;--acento:#ea580c;--acento-2:#c2410c;--ok:#16a34a}
-@media (prefers-color-scheme:dark){:root{--fondo:#1c1917;--tarjeta:#292524;--texto:#fafaf9;--suave:#a8a29e;--borde:#44403c;--acento:#fb923c;--acento-2:#f97316}}
+:root{--fondo:#fff7ed;--tarjeta:#fff;--texto:#1c1917;--suave:#78716c;--borde:#e7e5e4;--acento:#c2410c;--sobre-acento:#fff;--acento-2:#c2410c;--ok:#16a34a}
+@media (prefers-color-scheme:dark){:root{--fondo:#1c1917;--tarjeta:#292524;--texto:#fafaf9;--suave:#a8a29e;--borde:#44403c;--acento:#fb923c;--sobre-acento:#1c1917;--acento-2:#f97316}}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--fondo);color:var(--texto)}
 header{padding:20px 16px 10px;text-align:center}header h1{margin:0;font-size:26px}header p{margin:4px 0 0;color:var(--suave);font-size:14px}
-.mesa{display:inline-block;margin-top:8px;background:var(--acento);color:#fff;padding:4px 12px;border-radius:999px;font-weight:700}
+.mesa{display:inline-block;margin-top:8px;background:var(--acento);color:var(--sobre-acento);padding:4px 12px;border-radius:999px;font-weight:700}
 nav{position:sticky;top:0;background:var(--fondo);display:flex;gap:8px;overflow-x:auto;padding:10px 16px;z-index:5;border-bottom:1px solid var(--borde)}
 nav button{flex:none;border:1px solid var(--borde);background:var(--tarjeta);color:var(--texto);border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer}
-nav button.on{background:var(--acento);border-color:var(--acento);color:#fff}
+nav button.on{background:var(--acento);border-color:var(--acento);color:var(--sobre-acento)}
 main{padding:12px 16px 120px;max-width:760px;margin:0 auto;display:grid;gap:10px}
 .plato{display:flex;gap:12px;background:var(--tarjeta);border:1px solid var(--borde);border-radius:16px;padding:12px;cursor:pointer;text-align:left;color:inherit;font:inherit;width:100%}
 .plato[disabled]{opacity:.5;cursor:not-allowed}.plato img{width:84px;height:84px;object-fit:cover;border-radius:12px;flex:none}
@@ -14,16 +14,16 @@ main{padding:12px 16px 120px;max-width:760px;margin:0 auto;display:grid;gap:10px
 .promo{display:inline-block;background:#dc2626;color:#fff;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:800;margin:2px 4px 2px 0}
 .antes{text-decoration:line-through;color:var(--suave);font-weight:400;margin-right:6px}.ahorro{color:#dc2626;font-weight:700}
 .plato b{display:block;font-size:16px}.plato small{display:block;color:var(--suave);margin:3px 0}.plato .precio{font-weight:800;color:var(--acento)}
-.carrito{position:fixed;left:12px;right:12px;bottom:12px;max-width:736px;margin:0 auto;background:var(--acento);color:#fff;border:0;border-radius:16px;padding:14px 18px;font-size:17px;font-weight:800;display:none;justify-content:space-between;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.carrito{position:fixed;left:12px;right:12px;bottom:12px;max-width:736px;margin:0 auto;background:var(--acento);color:#fff;border:0;border-radius:var(--sobre-acento);padding:14px 18px;font-size:17px;font-weight:800;display:none;justify-content:space-between;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .capa{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:flex-end;justify-content:center;z-index:20}
 .capa.on{display:flex}.hoja{background:var(--tarjeta);width:100%;max-width:760px;max-height:88vh;overflow:auto;border-radius:20px 20px 0 0;padding:18px}
 .hoja h2{margin:0 0 10px}.op{display:flex;align-items:center;gap:8px;padding:9px;border:1px solid var(--borde);border-radius:12px;margin:5px 0}
 .fila{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--borde)}
 input,textarea,select{width:100%;padding:11px;border:1px solid var(--borde);border-radius:12px;background:var(--fondo);color:var(--texto);font-size:16px;margin:4px 0}
 .btn{width:100%;border:0;border-radius:14px;padding:14px;font-size:16px;font-weight:800;cursor:pointer;margin-top:8px}
-.btn-p{background:var(--acento);color:#fff}.btn-w{background:#25d366;color:#fff}.btn-s{background:transparent;color:var(--texto);border:1px solid var(--borde)}
+.btn-p{background:var(--acento);color:var(--sobre-acento)}.btn-w{background:#25d366;color:#fff}.btn-s{background:transparent;color:var(--texto);border:1px solid var(--borde)}
 .tipos{display:flex;gap:6px}.tipos label{flex:1;text-align:center;border:1px solid var(--borde);border-radius:12px;padding:10px 4px;cursor:pointer;font-size:14px}
-.tipos input{display:none}.tipos label.on{border-color:var(--acento);background:var(--acento);color:#fff}
+.tipos input{display:none}.tipos label.on{border-color:var(--acento);background:var(--acento);color:var(--sobre-acento)}
 .cant{display:flex;align-items:center;gap:10px}.cant button{width:38px;height:38px;border-radius:50%;border:1px solid var(--borde);background:var(--fondo);color:var(--texto);font-size:20px}
 .ok{text-align:center;padding:20px 6px}.ok b{font-size:44px;display:block;color:var(--ok)}.suave{color:var(--suave);font-size:13px}
 .seg{background:var(--tarjeta);border:1px solid var(--borde);border-radius:16px;padding:14px;margin:12px 0;text-align:left}
@@ -159,6 +159,6 @@ catch(err){b.disabled=false;b.textContent='Enviar pedido';alert(err&&err.message
 function enviarDirecto(){var c=datos();if(!c)return;var b=$('enviarDirecto');b.disabled=true;b.textContent='Enviando…';
 fetch(C.urlPedido,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({codigo:codigo,seguimiento:M.seguimiento?seg:null,tipo:tipo,canal:'QR',nombre:c.nombre,telefono:c.telefono,direccion:c.direccion,notas:c.notas,mesaId:C.mesaId,claveMesa:C.clave,lineas:carrito.map(function(x){return{productoId:x.id,cantidad:x.cant,opciones:x.ops,nota:x.nota};})})})
 .then(function(r){return r.json();}).then(function(r){if(!r.ok){b.disabled=false;b.textContent='Enviar pedido';alert(r.error||'No se pudo enviar. Intenta por WhatsApp.');return;}
-listo('¡Pedido recibido!','Tu orden es la <b>#'+r.numero+'</b>.'+(M.seguimiento?'':' Ya está en cocina.'));seguir('local',r.numero);})
+listo('¡Pedido recibido!','Tu orden es la <b>#'+r.numero+'</b>.'+(M.seguimiento?'':(r.porConfirmar?' El negocio la confirma en un momento.':' Ya está en cocina.')));seguir('local',r.numero);})
 .catch(function(){b.disabled=false;b.textContent='Enviar pedido';alert('No hay conexión con el negocio. Usa el botón de WhatsApp.');});}
 })();</script></body></html>
